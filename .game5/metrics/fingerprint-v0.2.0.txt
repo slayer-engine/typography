@@ -1,0 +1,11 @@
+fingerprint 2
+commit 7157703f4081ebb0a4402f025e9c0e981ce8ff89
+tree f6b5e5278608d194bef3e7f35e714105d7be0faf
+dirty false
+package . code 1705 tests 2030 statements 680 covered 632 coverage 92.9 declared 77 packages-passed 1
+package mocks code 100 tests 0 statements 0 covered 0 coverage 100.0 declared 0 packages-passed 0
+total code 1805 tests 2030 statements 680 covered 632 coverage 92.9 declared 77 packages-passed 1 packages 2
+sha256 58829245cb4dd11e4e4e0285448a77904b107508bb79af56fb8a3a8518f07917
+
+unhashed
+timing . 1.122s
